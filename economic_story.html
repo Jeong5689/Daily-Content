@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>경제 이야기</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        h1 {
+            color: #4A90E2;
+        }
+        form {
+            margin-top: 20px;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            background-color: #f9f9f9;
+        }
+        label {
+            display: block;
+            margin-bottom: 10px;
+        }
+        input[type="text"],
+        textarea {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 20px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        input[type="submit"] {
+            background-color: #4A90E2;
+            color: white;
+            padding: 10px 15px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        input[type="submit"]:hover {
+            background-color: #357ABD;
+        }
+    </style>
+</head>
+<body>
+    <h1>경제 이야기</h1>
+    <p>경제에 대한 생각이나 이야기를 나눠보세요!</p>
+
+    <form action="submit_economic_story.php" method="POST">
+        <label for="name">이름:</label>
+        <input type="text" id="name" name="name" required placeholder="이름을 입력하세요">
+
+        <label for="title">제목:</label>
+        <input type="text" id="title" name="title" required placeholder="제목을 입력하세요">
+
+        <label for="story">내용:</label>
+        <textarea id="story" name="story" rows="5" required placeholder="경제에 대한 이야기를 입력하세요"></textarea>
+
+        <input type="submit" value="게시하기">
+    </form>
+
+    <hr>
+
+    <h2>게시글 목록</h2>
+    <!-- 여기에 경제 이야기 게시글 목록이 표시될 수 있습니다. -->
+    <div class="economic-story-list">
+        <p>아직 게시글이 없습니다.</p>
+    </div>
+</body>
+</html>
